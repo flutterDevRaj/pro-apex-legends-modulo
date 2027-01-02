@@ -148,7 +148,7 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Apex Legends · Actualizado 2027-01-01 · Compartido bajo licencia MIT*
+*Apex Legends · Actualizado 2027-01-02 · Compartido bajo licencia MIT*
 
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*
